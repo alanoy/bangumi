@@ -6,7 +6,7 @@
       "name": "bangumi",
       "dependencies": {
         "@tailwindcss/vite": "^4.3.2",
-        "bangumi-data": "^0.3.238",
+        "bangumi-data": "^0.3.239",
         "tailwindcss": "^4.3.2",
       },
       "devDependencies": {
@@ -833,7 +833,7 @@
 
     "balanced-match": ["balanced-match@1.0.2", "", {}, "sha512-3oSeUO0TMV67hN1AmbXsK4yaqU7tjiHlbxRDZOpH0KW9+CeX4bRAaX0Anxt0tx2MrpRpWwQaPwIlISEJhYU5Pw=="],
 
-    "bangumi-data": ["bangumi-data@0.3.238", "", {}, "sha512-oVJkNWc+nH+a/OQzYQ0XHCIUY0/+Lf16LuRMrK2mxQ33NPjxQoG89+xyqonvwET16Aw2cnRKSF2J9ccM0coL2Q=="],
+    "bangumi-data": ["bangumi-data@0.3.239", "", {}, "sha512-NB1m8tklNvPH4NqtIlVO2EdV1/dv13s61oCQHWG+8R54NoL+VRZh7irwcYnvdyjV+aXBQ9S9wTukTsRCiIRRrA=="],
 
     "bare-events": ["bare-events@2.9.1", "", { "peerDependencies": { "bare-abort-controller": "*" }, "optionalPeers": ["bare-abort-controller"] }, "sha512-Z0oHEHAFDZkffN8Qc39zNZjQlMDkPJRyyyZieU1VH7u8c5S+qHZ2S8ixdKIAxEjfHO7FJxXmJWgteOghVanIsg=="],
 
